@@ -2,6 +2,14 @@
 
 **SQL · Python (pandas, matplotlib) · Excel · Tableau / Power BI**
 
+#Live Dashboards
+delivery and reviews
+(https://public.tableau.com/app/profile/harshitha.kancharla/viz/OlistRetentionAnalysis_17962950250600/DeliveryandReviews?publish=yes)
+overview
+(https://public.tableau.com/app/profile/harshitha.kancharla/viz/OlistRetentionAnalysis_17962950250600/overview?publish=yes)
+product and regions
+(https://public.tableau.com/app/profile/harshitha.kancharla/viz/OlistRetentionAnalysis_17962950250600/ProductsandRegions?publish=yes)
+
 ## Business Problem
 Olist is a Brazilian online marketplace. Almost every customer buys once and never returns. This project asks:
 
